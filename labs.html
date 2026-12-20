@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <meta name="description" content="Quinones Creative Labs — Street 2 Home, Blacktop Arcana, and QCL Academy from Quinones Creative Studio.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://antmik239-glitch.github.io/QuinonesCreativeStudio/labs.html">
@@ -17,46 +20,192 @@
   <meta name="twitter:image" content="https://antmik239-glitch.github.io/QuinonesCreativeStudio/images/qcl-logo-og.jpg">
   <title>Quinones Creative Labs | QCL</title>
   <style>
-    *{box-sizing:border-box} :root{--bg:#ffffff;--panel:#ffffff;--line:#e7dddd;--ink:#171717;--muted:#5a5a5a;--lime:#8f1822;--green:#6d1119}
-    html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
-    .wrap{width:min(1120px,calc(100% - 36px));margin:auto}.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{color:var(--ink);font-weight:900;letter-spacing:.12em;text-decoration:none}.navlinks{display:flex;gap:18px;align-items:center}.navlinks a{color:var(--muted);text-decoration:none;font-weight:700}.navlinks a:hover{color:var(--lime)}
-    .hero{padding:100px 0 72px}.tag{color:var(--lime);font-size:.78rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase}h1{font-size:clamp(3.2rem,10vw,7rem);line-height:.9;margin:14px 0 24px;max-width:920px}h1 span{color:var(--lime)}
-    .lead{max-width:710px;font-size:1.25rem;color:var(--muted)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.button{padding:13px 19px;border-radius:999px;text-decoration:none;font-weight:900;display:inline-block}.primary{background:var(--lime);color:#fff}.secondary{border:1px solid var(--line);color:var(--ink)}
-    .section{padding:70px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:28px}.section h2{font-size:clamp(2rem,5vw,3.7rem);line-height:1;margin:8px 0}.section-head p{color:var(--muted);max-width:500px}
-    .featured{display:grid;grid-template-columns:1.15fr .85fr;border:1px solid var(--line);background:linear-gradient(135deg,#fdf3f3,#ffffff);border-radius:28px;overflow:hidden}.feature-copy{padding:clamp(28px,5vw,58px)}.feature-copy h3{font-size:clamp(2.2rem,5vw,4.5rem);line-height:1;margin:12px 0}.feature-copy p{color:var(--muted);max-width:560px}.status{display:inline-flex;align-items:center;gap:8px;background:#fbe9eb;color:#8f1822;padding:7px 11px;border-radius:999px;font-size:.8rem;font-weight:800}.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
-    .phone-stage{min-height:480px;display:grid;place-items:center;background:radial-gradient(circle,#f6d9dc 0,#fdf3f3 45%,#ffffff 75%);padding:34px}.phone{width:min(280px,100%);background:#ffffff;border:7px solid #e7dddd;border-radius:38px;padding:19px;box-shadow:0 28px 65px rgba(143,24,34,.18)}.phone .mini{background:#faf5f5;border-radius:18px;padding:18px;margin:12px 0}.phone b{color:var(--lime)}.book-price{font-size:1.8rem;font-weight:900;margin:16px 0 0}.book-price span{font-size:.9rem;font-weight:700;color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:25px;min-height:220px}.card .num{color:var(--lime);font-weight:900}.card h3{font-size:1.35rem;margin:34px 0 8px}.card p{color:var(--muted)}.card small{color:#5a5a5a}
-    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted)}
-    @media(max-width:760px){.featured{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.section-head{display:block}.hero{padding-top:72px}.navlinks a:first-child{display:none}}
+    *{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --bg:#ffffff;--ink:#161313;--muted:#6b6262;--faint:#9a8f8f;
+      --red:#8f1822;--red-dark:#6d1119;--red-soft:#faf1f1;--line:#ece3e3;
+      --shadow:0 1px 2px rgba(22,19,19,.04),0 12px 32px -12px rgba(22,19,19,.12);
+      --shadow-lift:0 2px 4px rgba(22,19,19,.05),0 24px 48px -16px rgba(143,24,34,.22);
+    }
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--ink);
+      font:400 16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+      -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    ::selection{background:var(--red);color:#fff}
+    .wrap{width:min(1140px,calc(100% - 44px));margin-inline:auto}
 
-    .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.qcl-art{display:grid;place-items:center;background:var(--lime);color:#fff;font-size:3rem;font-weight:900;letter-spacing:.08em}.project-card{display:block;overflow:hidden;border-radius:24px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}.project-card:hover,.project-card:focus-visible{transform:translateY(-4px);border-color:var(--lime)}.project-art{height:220px;position:relative;overflow:hidden}.project-body{padding:25px}.project-body h3{font-size:1.7rem;margin:5px 0}.project-body p{color:var(--muted);margin:0 0 16px}.project-kicker{font-size:.75rem;letter-spacing:.13em;font-weight:900;color:var(--lime)}.project-link{font-weight:900;color:var(--lime)}.project-art img{width:100%;height:100%;object-fit:cover;display:block}.book-details{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.85);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease}.book-details.open{opacity:1;visibility:visible}.book-panel{position:relative;width:min(94vw,640px);max-height:85vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;text-align:left}.book-details h3{font-size:1.5rem;margin:5px 0}.book-details p:last-child{color:var(--muted)}.book-close{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#ffffff;color:var(--lime);font:inherit;font-size:1.3rem;line-height:1;cursor:pointer}body.book-open{overflow:hidden}@media (prefers-reduced-motion:reduce){.book-details{transition:none}}@media(max-width:760px){.project-grid{grid-template-columns:1fr}.project-art{height:270px}}
+    /* Nav */
+    .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);
+      -webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
+      border-bottom:1px solid var(--line)}
+    .nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;
+      font-weight:800;letter-spacing:.14em;font-size:.92rem}
+    .brand-mark{width:30px;height:30px;border-radius:8px;background:var(--red);color:#fff;
+      display:grid;place-items:center;font-size:.72rem;font-weight:800;letter-spacing:.04em}
+    .navlinks{display:flex;gap:30px;align-items:center}
+    .navlinks a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;transition:color .18s}
+    .navlinks a:hover{color:var(--red)}
+    .navlinks a.cta{color:#fff;background:var(--ink);padding:9px 18px;border-radius:999px;transition:background .18s}
+    .navlinks a.cta:hover{background:var(--red)}
+
+    /* Hero */
+    .hero{padding:104px 0 84px;border-bottom:1px solid var(--line);
+      background:linear-gradient(180deg,#fff 55%,var(--red-soft) 145%)}
+    .tag{display:inline-flex;align-items:center;gap:10px;color:var(--red);
+      font-size:.74rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+    .tag::before{content:"";width:26px;height:2px;background:var(--red);border-radius:2px}
+    h1{font-size:clamp(2.9rem,8.5vw,5.6rem);line-height:1.02;letter-spacing:-.03em;
+      font-weight:800;margin:22px 0 0;max-width:860px}
+    h1 span{color:var(--red)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
+    .button{padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.96rem;
+      transition:transform .18s,background .18s,border-color .18s,color .18s}
+    .button:hover{transform:translateY(-2px)}
+    .primary{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px rgba(143,24,34,.55)}
+    .primary:hover{background:var(--red-dark)}
+    .secondary{border:1px solid #ddd2d2;color:var(--ink);background:#fff}
+    .secondary:hover{border-color:var(--ink)}
+
+    /* Projects */
+    .section{padding:88px 0 96px}
+    .section-head{margin-bottom:44px}
+    .section h2{font-size:clamp(2rem,5vw,3.1rem);line-height:1.08;letter-spacing:-.025em;font-weight:800;margin-top:16px}
+    .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+    .project-card{display:flex;flex-direction:column;overflow:hidden;border-radius:20px;background:#fff;
+      border:1px solid var(--line);color:var(--ink);text-decoration:none;box-shadow:var(--shadow);
+      transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+    .project-card:hover,.project-card:focus-visible{transform:translateY(-5px);box-shadow:var(--shadow-lift);border-color:#e3caca}
+    .project-art{height:216px;position:relative;overflow:hidden;background:var(--red-soft)}
+    .project-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+    .project-card:hover .project-art img{transform:scale(1.04)}
+    .project-body{display:flex;flex-direction:column;flex:1;padding:28px 28px 30px}
+    .project-kicker{font-size:.72rem;letter-spacing:.18em;font-weight:800;color:var(--red)}
+    .project-body h3{font-size:1.55rem;letter-spacing:-.015em;line-height:1.15;margin:10px 0 10px}
+    .project-body p{color:var(--muted);font-size:.97rem}
+    .specs{list-style:none;margin:20px 0 4px;border-top:1px solid var(--line)}
+    .specs li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;
+      border-bottom:1px solid var(--line);font-size:.88rem}
+    .specs li span:first-child{color:var(--faint);font-weight:600}
+    .specs li span:last-child{font-weight:700;text-align:right}
+    .project-link{margin-top:auto;padding-top:22px;font-weight:800;font-size:.94rem;color:var(--red)}
+    .project-link i{font-style:normal;display:inline-block;transition:transform .2s}
+    .project-card:hover .project-link i{transform:translateX(4px)}
+
+    /* QCL art panel */
+    .qcl-art{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:30px;
+      background:linear-gradient(150deg,#a31d29 0%,var(--red) 45%,#570d14 100%);color:#fff}
+    .qcl-art .qcl-word{font-size:2.6rem;font-weight:800;letter-spacing:.1em;line-height:1}
+    .qcl-art .qcl-sub{font-size:.74rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+    .qcl-tiers{display:flex;gap:7px;flex-wrap:wrap}
+    .qcl-tiers span{font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:5px 11px;border-radius:999px;
+      border:1px solid rgba(255,255,255,.4);color:#fff}
+    .qcl-tiers span:last-child{background:#fff;color:var(--red-dark);border-color:#fff}
+
+    /* Book dialog */
+    .book-details{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;
+      padding:20px;background:rgba(22,10,11,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+      opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s ease}
+    .book-details.open{opacity:1;visibility:visible}
+    .book-panel{position:relative;width:min(94vw,600px);max-height:86vh;overflow:auto;background:#fff;
+      border-radius:22px;padding:40px 38px;box-shadow:0 40px 90px -20px rgba(0,0,0,.5);
+      transform:translateY(10px);transition:transform .28s ease}
+    .book-details.open .book-panel{transform:none}
+    .book-panel h3{font-size:2rem;letter-spacing:-.02em;line-height:1.1;margin:14px 0 18px}
+    .book-panel p{color:var(--muted);margin-bottom:16px}
+    .status{display:inline-flex;align-items:center;gap:8px;background:var(--red-soft);color:var(--red);
+      padding:6px 13px;border-radius:999px;font-size:.8rem;font-weight:800}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--red)}
+    .book-price{font-size:2rem;font-weight:800;color:var(--ink);margin:6px 0 18px}
+    .book-price span{font-size:.95rem;font-weight:600;color:var(--muted)}
+    .book-close{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;
+      border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:1.25rem;
+      line-height:1;cursor:pointer;transition:border-color .18s,color .18s}
+    .book-close:hover{border-color:var(--red);color:var(--red)}
+    body.book-open{overflow:hidden}
+
+    footer{border-top:1px solid var(--line);padding:34px 0 40px;color:var(--muted);font-size:.9rem}
+    .footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .footer-row a{color:var(--muted);text-decoration:none;font-weight:600}
+    .footer-row a:hover{color:var(--red)}
+
+    @media(max-width:900px){.project-grid{grid-template-columns:1fr;max-width:560px}}
+    @media(max-width:640px){
+      .hero{padding:72px 0 60px}.section{padding:64px 0 72px}
+      .navlinks{gap:18px}.navlinks a:not(.cta){display:none}
+      .project-art{height:200px}.book-panel{padding:32px 26px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .book-details,.book-panel,.project-card,.project-art img{transition:none}
+      html{scroll-behavior:auto}
+    }
   </style>
 </head>
 <body>
-  <header class="top"><div class="wrap nav"><a class="brand" href="labs.html">QCL / LABS</a><nav class="navlinks"><a href="index.html">Studio</a><a href="#projects">Projects</a><a href="mailto:antmik239@gmail.com?subject=QCS%20Labs">Contact</a></nav></div></header>
+  <header class="top"><div class="wrap nav">
+    <a class="brand" href="labs.html"><span class="brand-mark">QCL</span>QCL&nbsp;/&nbsp;LABS</a>
+    <nav class="navlinks"><a href="index.html">Studio</a><a href="#projects">Projects</a><a class="cta" href="mailto:antmik239@gmail.com?subject=QCS%20Labs">Contact</a></nav>
+  </div></header>
   <main>
-    <section class="hero"><div class="wrap"><p class="tag">Build • Test • Improve</p><h1>Ideas built into <span>working things.</span></h1><div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button secondary" href="index.html">Visit QCS Studio</a></div></div></section>
+    <section class="hero"><div class="wrap">
+      <p class="tag">Build · Test · Improve</p>
+      <h1>Ideas built into <span>working things.</span></h1>
+      <div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button secondary" href="index.html">Visit QCS Studio</a></div>
+    </div></section>
     <section id="projects" class="section"><div class="wrap">
-      <div class="section-head"><div><p class="tag">Projects in the works</p><h2>Current Projects</h2></div></div>
+      <div class="section-head"><p class="tag">Projects in the works</p><h2>Current Projects</h2></div>
       <div class="project-grid">
         <a class="project-card" href="street2home.html" aria-label="Explore Street 2 Home">
           <div class="project-art"><img src="images/street2home-preview.jpg" alt="Street2Home app preview — home screen, resources list, and place details on four phones"></div>
-          <div class="project-body"><span class="project-kicker">01 · COMMUNITY APP</span><h3>Street 2 Home</h3><p>A welcoming, phone-first guide to food, shelter, showers, charging, ID support, and other essential resources.</p><span class="project-link">Explore the project →</span></div>
+          <div class="project-body">
+            <span class="project-kicker">01 · COMMUNITY APP</span>
+            <h3>Street 2 Home</h3>
+            <p>A welcoming, phone-first guide to food, shelter, showers, charging, ID support, and other essential resources.</p>
+            <ul class="specs">
+              <li><span>Format</span><span>Phone-first app</span></li>
+              <li><span>Focus</span><span>Essential resources</span></li>
+              <li><span>Status</span><span>In the works</span></li>
+            </ul>
+            <span class="project-link">Explore the project <i>→</i></span>
+          </div>
         </a>
         <a class="project-card" href="#blacktop-details" data-book-open aria-label="Explore Blacktop Arcana">
           <div class="project-art"><img src="images/blacktop-arcana-book.jpg" alt="Blacktop Arcana book — front cover, spine, and back cover"></div>
-          <div class="project-body"><span class="project-kicker">02 · SUPERNATURAL THRILLER</span><h3>Blacktop Arcana</h3><p>Book One: The Devil's Mile — 55 chapters, ~71,000 words. $5 ebook, publishing in progress.</p><span class="project-link">Explore the book →</span></div>
+          <div class="project-body">
+            <span class="project-kicker">02 · SUPERNATURAL THRILLER</span>
+            <h3>Blacktop Arcana</h3>
+            <p>Book One: The Devil's Mile. The road was supposed to be an escape — for Kane Vane, it became a path into a hidden world where symbols hold power.</p>
+            <ul class="specs">
+              <li><span>Chapters</span><span>55</span></li>
+              <li><span>Length</span><span>~71,000 words</span></li>
+              <li><span>Ebook</span><span>$5 · publishing in progress</span></li>
+            </ul>
+            <span class="project-link">Explore the book <i>→</i></span>
+          </div>
         </a>
         <a class="project-card" href="https://whop.com/qclabs-hackingacademy/" aria-label="Explore QCL Academy">
-          <div class="project-art qcl-art">QCL</div>
-          <div class="project-body"><span class="project-kicker">03 · HACKING ACADEMY</span><h3>QCL Academy</h3><p>QCL Hacking Academy — 24 labs, Labs 00–01 free. $10 Full Access / $2 single lab.</p><span class="project-link">Visit the store →</span></div>
+          <div class="project-art qcl-art">
+            <div class="qcl-word">QCL</div>
+            <div class="qcl-sub">Hacking Academy</div>
+            <div class="qcl-tiers"><span>Easy</span><span>Medium</span><span>Hard</span><span>Professional</span></div>
+          </div>
+          <div class="project-body">
+            <span class="project-kicker">03 · HACKING ACADEMY</span>
+            <h3>QCL Academy</h3>
+            <p>Learn real bug classes in a phone-friendly browser desktop. Every difficulty tier is a different bug — no installs, start free.</p>
+            <ul class="specs">
+              <li><span>Labs</span><span>24 · Labs 00–01 free</span></li>
+              <li><span>Full Access</span><span>$10 one-time</span></li>
+              <li><span>Single lab</span><span>$2</span></li>
+            </ul>
+            <span class="project-link">Visit the store <i>→</i></span>
+          </div>
         </a>
       </div>
-      <div id="blacktop-details" class="book-details" role="dialog" aria-modal="true" aria-label="Blacktop Arcana — The Devil's Mile"><div class="book-panel"><button class="book-close" type="button" aria-label="Close">&times;</button><p class="tag">Blacktop Arcana · Book One</p><h3>The Devil's Mile</h3><p><span class="status"><span class="dot"></span>Publishing in progress</span></p><p class="book-price">$5 <span>ebook</span></p><p>The road was supposed to be an escape. For Kane Vane, it became something far greater — a path into a hidden world where motion moves more than machines, where symbols hold power, and where the lines between reality, memory, and something older begin to blur.</p><p>As the marks awaken and the Passenger stirs, Kane is forced to confront the truth about his past, the people he's lost, and the power that's been running beside him all along.</p><p>55 chapters, ~71,000 words. Publishing in progress.</p></div></div>
+      <div id="blacktop-details" class="book-details" role="dialog" aria-modal="true" aria-label="Blacktop Arcana — The Devil's Mile"><div class="book-panel"><button class="book-close" type="button" aria-label="Close">&times;</button><p class="tag">Blacktop Arcana · Book One</p><h3>The Devil's Mile</h3><p><span class="status"><span class="dot"></span>Publishing in progress</span></p><p class="book-price">$5 <span>ebook</span></p><p>The road was supposed to be an escape. For Kane Vane, it became something far greater — a path into a hidden world where motion moves more than machines, where symbols hold power, and where the lines between reality, memory, and something older begin to blur.</p><p>As the marks awaken and the Passenger stirs, Kane is forced to confront the truth about his past, the people he's lost, and the power that's been running beside him all along.</p><ul class="specs"><li><span>Chapters</span><span>55</span></li><li><span>Length</span><span>~71,000 words</span></li><li><span>Format</span><span>Ebook (EPUB)</span></li></ul></div></div>
     </div></section>
   </main>
-  <footer><div class="wrap">© 2026 Quinones Creative Labs</div></footer>
+  <footer><div class="wrap footer-row"><span>© 2026 Quinones Creative Labs</span><a href="index.html">Quinones Creative Studio →</a></div></footer>
 <script>
 (function () {
   var details = document.getElementById('blacktop-details');
