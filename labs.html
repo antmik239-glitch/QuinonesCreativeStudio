@@ -5407,7 +5407,7 @@ Accept: application/json</textarea></div>
     opts=opts||{};
     var ctrl=(typeof AbortController==="function")?new AbortController():null;
     var timer=ctrl?setTimeout(function(){ctrl.abort();},QCL_SERVER.timeoutMs):null;
-    var init={method:opts.method||"GET",headers:{"Content-Type":"application/json","X-QCL-Client":"web/"+QCL_SERVER.version}};
+    var init={method:opts.method||"GET",headers:{"Content-Type":"application/json"}};
     if(opts.body) init.body=opts.body;
     if(ctrl) init.signal=ctrl.signal;
     return fetch(url,init).then(function(r){
