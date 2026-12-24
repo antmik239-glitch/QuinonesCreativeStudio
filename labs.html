@@ -1441,6 +1441,46 @@ footer{border-top-color:#334155;color:#64748b;font-family:inherit}
   .land-btn{transition:none}
 }
 
+
+/* ===== QCLabs accounts (preview patch) ===== */
+.qcl-acct-chip{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1px solid var(--line2,#2a4a2a);border-radius:12px;padding:12px 14px;margin:14px 0;background:#0a140a;color:#eaffea;font-size:.92rem;line-height:1.5}
+.qcl-acct-chip .grow{flex:1 1 220px;min-width:0}
+.qcl-acct-chip b{color:#fff;overflow-wrap:anywhere}
+.qcl-acct-chip .sub{display:block;color:#9db89a;font-size:.84rem}
+.qcl-acct-btn{font:inherit;font-weight:800;cursor:pointer;border-radius:10px;padding:10px 16px;border:1px solid var(--accent,#2bff6a);background:var(--accent,#2bff6a);color:#041007}
+.qcl-acct-btn.ghost{background:transparent;color:#eaffea;border-color:var(--line2,#2a4a2a)}
+.qcl-acct-btn:disabled{opacity:.55;cursor:wait}
+.qcl-admin-badge{display:inline-block;font-family:var(--font-mono,monospace);font-size:.68rem;font-weight:800;letter-spacing:.08em;background:#ffb000;color:#1a1000;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:middle;text-transform:uppercase}
+.land-acct{margin:18px 0 0;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:.92rem;color:#334155}
+.land-acct button{font:inherit;font-weight:800;cursor:pointer;border-radius:99px;padding:9px 18px;border:1.5px solid #0f172a;background:#fff;color:#0f172a}
+.land-acct button:hover{background:#0f172a;color:#fff}
+.land-acct .who{font-weight:700;color:#0f172a;overflow-wrap:anywhere}
+.qcl-acct-overlay{position:fixed;inset:0;z-index:9999;background:rgba(2,8,4,.72);display:none;align-items:center;justify-content:center;padding:16px}
+.qcl-acct-overlay.open{display:flex}
+.qcl-acct-card{background:#071008;border:1px solid #2a4a2a;border-radius:16px;max-width:430px;width:100%;padding:24px;color:#eaffea;box-shadow:0 24px 70px rgba(0,0,0,.6);max-height:calc(100vh - 32px);overflow:auto}
+.qcl-acct-card h2{margin:0 0 6px;font-size:1.35rem;color:#fff}
+.qcl-acct-card p{margin:0 0 14px;line-height:1.55;color:#c4dcc0;font-size:.94rem}
+.qcl-acct-card label{display:block;font-weight:700;margin:12px 0 6px;color:#fff}
+.qcl-acct-card input{width:100%;box-sizing:border-box;font:inherit;padding:13px;border-radius:10px;border:1px solid #2a4a2a;background:#0a140a;color:#fff}
+.qcl-acct-card input:focus{outline:2px solid var(--accent,#2bff6a);outline-offset:1px}
+.qcl-acct-err{color:#ffb000;font-weight:700;min-height:1.2em;margin:10px 0 0;line-height:1.45}
+.qcl-acct-ok{color:#2bff6a;font-weight:700;margin:10px 0 0;line-height:1.45}
+.qcl-acct-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.qcl-acct-actions .qcl-acct-btn{flex:1 1 160px}
+.qcl-acct-link{background:none;border:0;color:#9db89a;font:inherit;font-size:.88rem;cursor:pointer;padding:8px 2px;text-decoration:underline}
+.qcl-acct-link:disabled{opacity:.5;cursor:default;text-decoration:none}
+#pwAcctGate{border:1px solid #ffb000;border-radius:12px;padding:13px 15px;margin:12px 0 4px;background:#171106;color:#ffe9b8;line-height:1.55;font-size:.93rem}
+#pwAcctGate.signed{border-color:#2a4a2a;background:#0a140a;color:#eaffea}
+#pwAcctGate .qcl-acct-btn{margin-top:10px}
+#qclAcctGoogle{display:flex;justify-content:center;min-height:44px}
+#qclAcctGoogle:empty{display:none}
+.qcl-acct-divider{display:flex;align-items:center;gap:12px;margin:16px 0 2px;color:#9db89a;font-size:.85rem}
+.qcl-acct-divider::before,.qcl-acct-divider::after{content:"";flex:1;border-top:1px solid #2a4a2a}
+.qcl-acct-pwwrap{position:relative}
+.qcl-acct-pwwrap input{padding-right:74px}
+.qcl-acct-show{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:#9db89a;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;padding:8px}
+.qcl-acct-fineprint{font-size:.85rem;margin-top:14px}
+
 </style>
 
 </head>
@@ -1471,6 +1511,7 @@ footer{border-top-color:#334155;color:#64748b;font-family:inherit}
         <button type="button" class="land-btn ghost" data-land="lab">One lab — $2 →<small>pick any lab 02–23</small></button>
         <button type="button" class="land-btn ghost" data-land="full">Full Access — $6 →<small>every lab 02–24, one-time</small></button>
       </div>
+      <div class="land-acct land-in" id="landAcct" style="--d:1.55s"><span>Progress + unlocks on every device:</span><button type="button" data-acct-open>Sign in / Create account</button></div>
       <p class="land-micro land-in" style="--d:1.6s">No card for the free labs. $2 / $6 are one-time — no subscription, no renewal. All sales are final — no refunds, so try the free labs first. Support: <a href="mailto:antmik239@gmail.com">antmik239@gmail.com</a> — paid but locked? Email us, do not pay again.</p>
     </div>
 
@@ -1478,6 +1519,59 @@ footer{border-top-color:#334155;color:#64748b;font-family:inherit}
   </div>
 </div>
 
+<!-- ===== QCLabs account sign-in (preview patch) ===== -->
+<div class="qcl-acct-overlay" id="qclAcctOverlay" role="dialog" aria-modal="true" aria-labelledby="qclAcctTitle">
+  <div class="qcl-acct-card">
+    <div id="qclAcctStepAuth">
+      <h2 id="qclAcctTitle">Sign in to QCLabs</h2>
+      <p id="qclAcctIntro">One account for your progress and your unlocks, on every device. Sign in with Google in one tap, or use email + password. New here? Create your free account below. Free Labs 00–01 never need an account.</p>
+      <div id="qclAcctGoogle"></div>
+      <div class="qcl-acct-divider" id="qclAcctDivider"><span>or with email</span></div>
+      <form id="qclAcctForm" novalidate>
+        <label for="qclAcctEmail">Email</label>
+        <input id="qclAcctEmail" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" />
+        <label for="qclAcctPassword">Password</label>
+        <div class="qcl-acct-pwwrap">
+          <input id="qclAcctPassword" type="password" autocomplete="current-password" placeholder="Your password" />
+          <button type="button" class="qcl-acct-show" id="qclAcctShowPw" aria-label="Show password">Show</button>
+        </div>
+        <div class="qcl-acct-err" id="qclAcctErr1" role="alert"></div>
+        <div class="qcl-acct-actions">
+          <button type="submit" class="qcl-acct-btn" id="qclAcctSignIn">Sign in →</button>
+          <button type="button" class="qcl-acct-btn ghost" id="qclAcctCreate">Create account</button>
+        </div>
+      </form>
+      <p class="qcl-acct-fineprint">Forgot your password? Sign in with Google (same account), then set a new one. No Google? Email <b>antmik239@gmail.com</b> and we will reset it with you.</p>
+      <div class="qcl-acct-actions">
+        <button type="button" class="qcl-acct-btn ghost" data-acct-close>Not now</button>
+      </div>
+    </div>
+    <div id="qclAcctStepDone" hidden>
+      <h2 id="qclAcctDoneTitle">You are signed in</h2>
+      <p id="qclAcctDoneSub"></p>
+      <div id="qclAcctSetPw">
+        <label for="qclAcctNewPassword" id="qclAcctSetPwLabel">Add a password (optional)</label>
+        <div class="qcl-acct-pwwrap">
+          <input id="qclAcctNewPassword" type="password" autocomplete="new-password" placeholder="New password (8+ characters)" />
+          <button type="button" class="qcl-acct-show" id="qclAcctShowNewPw" aria-label="Show password">Show</button>
+        </div>
+        <div id="qclAcctCurrentPwWrap" hidden>
+          <label for="qclAcctCurrentPassword">Current password</label>
+          <input id="qclAcctCurrentPassword" type="password" autocomplete="current-password" placeholder="Current password" />
+        </div>
+        <div class="qcl-acct-err" id="qclAcctErr2" role="alert"></div>
+        <div class="qcl-acct-ok" id="qclAcctOk2" aria-live="polite"></div>
+        <div class="qcl-acct-actions">
+          <button type="button" class="qcl-acct-btn ghost" id="qclAcctSetPwBtn">Save password</button>
+        </div>
+      </div>
+      <div class="qcl-acct-actions">
+        <button type="button" class="qcl-acct-btn" id="qclAcctDoneBtn">Keep hacking →</button>
+        <button type="button" class="qcl-acct-btn ghost" id="qclAcctSignOut">Sign out</button>
+      </div>
+    </div>
+  </div>
+</div>
 <header class="topbar">
   <div class="topbar-in">
     <div class="brand">HACKING<b>_</b>STUDIO</div>
@@ -3549,9 +3643,10 @@ Accept: application/json</textarea></div>
       </div>
     </div>
 
+    <div class="qcl-acct-chip" data-acct-chip></div>
     <form class="signup" id="signupForm" novalidate>
       <h2 id="signupTitle">Create your free account</h2>
-      <p id="signupSub">Name + email. Progress saves on this device; export a code to move phones (Save &amp; Library).</p>
+      <p id="signupSub">Name + email for this device — or sign in above and your progress + unlocks follow your account to every device.</p>
       <div class="row">
         <div><label for="suName">Your name</label><input id="suName" name="name" autocomplete="name" placeholder="e.g. Ant" /></div>
         <div><label for="suEmail">Email</label><input id="suEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" /></div>
@@ -3585,6 +3680,7 @@ Accept: application/json</textarea></div>
           <div class="wx-body"><div class="paywall-card">
 <h2 id="paywallTitle">🔒 Unlock this lab</h2>
     <p id="paywallSub">Your free trial covers Lab 00 + Lab 01.</p>
+    <div id="pwAcctGate"></div>
     <div class="plans" style="margin:0 0 6px">
       <button type="button" class="plan full" id="pwOptFull" style="text-align:left;cursor:pointer;color:inherit;font:inherit">
         <h2>Full Access</h2><div class="price">$6 <span style="font-size:.8rem;color:var(--muted)">one-time</span></div>
@@ -3861,13 +3957,14 @@ Accept: application/json</textarea></div>
           <div class="wx-title"><span>💾</span><span class="tt">Save &amp; Library — keep your progress, take it with you</span><span class="wx-btns"><button type="button" data-wact="min" aria-label="Minimise Save and Library">—</button><button type="button" data-wact="max" aria-label="Maximise Save and Library">▢</button><button type="button" data-wact="close" class="wx-close" aria-label="Close Save and Library">✕</button></span></div>
           <div class="wx-body dark">
             <h2 class="sec" style="margin-top:4px">Save &amp; Library</h2>
-            <p class="secsub">Working at the library, on a shared computer, or switching between your phone and a library PC? This is how your place survives that. There is <b style="color:#fff">no account and no cloud sync in this page</b> — your portable copy is a file or a code that <em>you</em> carry.</p>
+            <p class="secsub">Working at the library, on a shared computer, or switching between your phone and a library PC? This is how your place survives that. Sign in and your progress <b style="color:#fff">syncs to your QCLabs account</b> automatically — plus the file / code below still works as your own portable copy.</p>
 
             <div class="lvl-hero" style="margin-top:6px">
               <div class="lvl-top"><span class="lvl-badge" style="background:var(--cyan)">💾 AUTO-SAVE</span><span class="lvl-title">Saves on this device</span></div>
               <p class="save-status" style="margin:10px 0 0">Status: <b id="saveSummary">—</b><br>Last saved: <b class="save-last-display">No save yet</b><br><span id="saveStoreNote">Auto-save runs every few seconds while you work — points, level, finished labs, difficulty tiers and skips, visited list, Capstone check-offs, report drafts, QCL Editor drafts, your wallpaper choice, your notes, practice-streak visit days, and terminal / proxy / Ask QCLabs history.</span></p>
             </div>
 
+            <div class="qcl-acct-chip" data-acct-chip></div>
             <h2 class="sec">Take your file / code with you</h2>
             <p class="secsub">Before you leave the library computer, do one of these — then your progress travels with you, not with that machine:</p>
             <ol class="save-steps">
@@ -5293,7 +5390,7 @@ Accept: application/json</textarea></div>
     for(var i=2;i<=23;i++){ if(S["lab"+i+"Paid"]) return true; }
     return false;
   }
-  function qclFullAccess(){ return !!S.fullAccess || qclGrandfathered(); }
+  function qclFullAccess(){ return !!S.fullAccess || qclGrandfathered() || (typeof qclAcctFull==="function"&&qclAcctFull()); }
   window.__qclFullAccess=qclFullAccess;
   function qclEntitlement(){
     var labs=[]; if(S.unlockedLabs) Object.keys(S.unlockedLabs).forEach(function(k){ if(S.unlockedLabs[k]) labs.push(+k); });
@@ -5343,7 +5440,11 @@ Accept: application/json</textarea></div>
       .then(function(v){
         if(v&&v.verified===true&&(v.kind==="full"||v.kind==="lab")){
           if(v.token) S.entitlementToken=String(v.token).slice(0,500);
-          var granted=qclGrantEntitlement(v);
+          var granted;
+          if(typeof qclAcctSignedIn==="function" && qclAcctSignedIn()){
+            qclAcctGrantVerified(v.kind,(typeof v.lab==="number"?v.lab:null));
+            granted=true;
+          } else granted=qclGrantEntitlement(v);
           return {verified:granted,kind:v.kind,lab:(typeof v.lab==="number"?v.lab:null),entitlement:qclEntitlement()};
         }
         return {verified:false,reason:(v&&v.reason)||"server did not verify this order"};
@@ -5407,7 +5508,8 @@ Accept: application/json</textarea></div>
     opts=opts||{};
     var ctrl=(typeof AbortController==="function")?new AbortController():null;
     var timer=ctrl?setTimeout(function(){ctrl.abort();},QCL_SERVER.timeoutMs):null;
-    var init={method:opts.method||"GET",headers:{"Content-Type":"application/json"}};
+    var _h={"Content-Type":"application/json"}; if(typeof qclAcct!=="undefined"&&qclAcct&&qclAcct.token) _h["Authorization"]="Bearer "+qclAcct.token;
+    var init={method:opts.method||"GET",headers:_h};
     if(opts.body) init.body=opts.body;
     if(ctrl) init.signal=ctrl.signal;
     return fetch(url,init).then(function(r){
@@ -5443,22 +5545,718 @@ Accept: application/json</textarea></div>
       .catch(function(){ return {ok:false,configured:true,restored:0,reason:"entitlement check failed — nothing granted"}; });
   }
   window.__qclRestoreEntitlement=qclRestoreEntitlement;
-  // Progress backup: summary only (points/labs/entitlement), fire-and-
-  // forget. Local save stays the source of truth until accounts ship.
+  // Progress sync (accounts): local save is written first, always —
+  // the server copy is the cross-device mirror. Signed out, this is a
+  // no-op and the site behaves exactly as before accounts existed.
   function qclSyncProgress(){
-    // The live Worker has no /sync route — progress stays on this device.
-    return Promise.resolve({ok:false,configured:!!qclServerBase(),reason:"no sync endpoint — progress is on this device"});
+    if(typeof qclAcctPushProgress!=="function" || !qclAcctSignedIn())
+      return Promise.resolve({ok:false,configured:!!qclServerBase(),reason:"not signed in — progress is on this device"});
+    return qclAcctPushProgress(false);
   }
   window.__qclSyncProgress=qclSyncProgress;
-  // Debounced: progress saves fire often; the server hears about it at
-  // most every 5s, and only when a server + account actually exist.
+  // Debounced: autosave writes every ~2s while working; the server hears
+  // about it at most every 3s, and only when signed in.
   var qclSyncTimer=null;
   function qclScheduleSync(){
-    if(!qclServerBase() || !(S.account&&S.account.email)) return;
+    if(typeof qclAcctSignedIn!=="function" || !qclAcctSignedIn()) return;
+    qclAcct.dirty=true;
     if(qclSyncTimer) clearTimeout(qclSyncTimer);
-    qclSyncTimer=setTimeout(function(){ qclSyncTimer=null; qclSyncProgress(); },5000);
+    qclSyncTimer=setTimeout(function(){ qclSyncTimer=null; qclSyncProgress(); },3000);
   }
   window.__qclScheduleSync=qclScheduleSync;
+  // =====================================================================
+  // ACCOUNTS (preview patch) — Google one-tap + email/password sign-in
+  // (NO email codes, Micheal 2026-12-24), cross-device progress
+  // sync, per-account entitlements, admin role.
+  //
+  // Worker contract (https://qcl-entitlements.antmik239.workers.dev):
+  //   GET  /auth/config                          -> {googleClientId|null}
+  //   POST /auth/register     {email,password}   -> {token, user, entitlements}
+  //   POST /auth/login        {email,password}   -> {token, user, entitlements}
+  //   POST /auth/google       {credential}       -> {token, user, entitlements}
+  //   POST /auth/set-password (Bearer) {password,currentPassword?} -> {user}
+  //   POST /auth/sign-out     (Bearer token)     -> {ok:true} (revokes)
+  //   GET  /me                (Bearer token)     -> {user:{email,role}, entitlements:{...}}
+  //   GET  /entitlements      (Bearer token)     -> {admin, role, full, labs:["00",..], purchased}
+  //   GET  /progress          (Bearer token)     -> {progress:{labs:{...},snapshot,...}, updatedAt}
+  //   PUT  /progress          (Bearer token)     <- {progress:{labs:{...},snapshot,...}}
+  //        (Worker merges furthest-per-lab server-side; snapshot rides
+  //         along as a preserved top-level key. See worker/README.md.)
+  // Response parsing below tolerates common shape variants (token /
+  // sessionToken, user / account wrapper, entitlements array, raw
+  // snapshot) so small Worker-side naming differences do not break it.
+  //
+  // Rules that keep this safe next to the existing device unlock:
+  //  - Account unlocks live ONLY in qclAcct (memory) + the session record.
+  //    They are never written into S.fullAccess / S.unlockedLabs, so they
+  //    never leak into the on-device save or a progress code, and sign-out
+  //    removes them completely. The pre-existing device unlock (S.*) is
+  //    untouched and keeps working signed out.
+  //  - Progress synced to the server is stripped of entitlementToken and
+  //    of any custom wallpaper image; entitlement fields inside a server
+  //    progress payload are ignored on the way back in — unlocks come
+  //    from /entitlements (or role=admin) only, never from progress.
+  //  - Every network failure is graceful: the site works exactly as
+  //    before, progress keeps saving on this device, sync retries.
+  // =====================================================================
+  var QCL_SESSION_KEY="qcl-session-v1";
+  var qclAcct={ token:null, email:null, role:null, name:null,
+                fullAccess:false, labs:{}, sessionGrantFull:false, sessionGrantLabs:{}, hasPassword:false, hasGoogle:false,
+                status:"signed-out", lastSyncAt:null, dirty:false, syncing:false };
+  var qclAcctPending=null;      // callback to run after a successful sign-in
+  var qclAcctRetryTimer=null, qclAcctGoogleClientId=undefined; // undefined=unfetched, null=not configured
+  function qclAcctSignedIn(){ return !!qclAcct.token; }
+  function qclAcctIsAdmin(){ return qclAcctSignedIn() && qclAcct.role==="admin"; }
+  function qclAcctFull(){ return qclAcctSignedIn() && (qclAcctIsAdmin() || qclAcct.fullAccess || qclAcct.sessionGrantFull); }
+  function qclAcctLab(n){ return qclAcctFull() || !!(qclAcctSignedIn() && (qclAcct.labs[n] || qclAcct.sessionGrantLabs[n])); }
+  window.__qclAcctState=function(){ return { signedIn:qclAcctSignedIn(), email:qclAcct.email, role:qclAcct.role,
+    fullAccess:qclAcctFull(), labs:Object.keys(qclAcct.labs).map(Number), status:qclAcct.status, lastSyncAt:qclAcct.lastSyncAt }; };
+
+  function qclAcctSaveSession(){
+    try{
+      if(qclAcct.token) localStorage.setItem(QCL_SESSION_KEY, JSON.stringify({
+        token:qclAcct.token, email:qclAcct.email, role:qclAcct.role, name:qclAcct.name,
+        fullAccess:!!qclAcct.fullAccess, labs:Object.keys(qclAcct.labs).map(Number),
+        savedAt:new Date().toISOString() }));
+      else localStorage.removeItem(QCL_SESSION_KEY);
+    }catch(e){}
+  }
+  function qclAcctLoadSession(){
+    try{
+      var raw=localStorage.getItem(QCL_SESSION_KEY); if(!raw) return;
+      var s=JSON.parse(raw);
+      if(s && typeof s.token==="string" && s.token.length>=8 && validEmail(s.email||"")){
+        qclAcct.token=s.token; qclAcct.email=s.email; qclAcct.role=s.role||null; qclAcct.name=s.name||null;
+        // Cached entitlement = offline grace only (this whole page is
+        // client-side; /entitlements re-checks on every load/sign-in).
+        qclAcct.fullAccess=!!s.fullAccess; qclAcct.labs={};
+        (Array.isArray(s.labs)?s.labs:[]).forEach(function(n){ n=+n; if(n>=2&&n<=24) qclAcct.labs[n]=true; });
+        qclAcct.status="signed-in-offline-check";
+      }
+    }catch(e){}
+  }
+  // Authenticated fetch: same timeout/JSON rules as qclServerFetch, plus
+  // the Bearer token. Resolves {status, body} instead of throwing on HTTP
+  // errors so callers can tell 401 (session dead) from offline (throw).
+  function qclAcctFetch(path, opts){
+    opts=opts||{};
+    var base=qclServerBase();
+    if(!base || typeof fetch!=="function") return Promise.reject(new Error("no server"));
+    var ctrl=(typeof AbortController==="function")?new AbortController():null;
+    var timer=ctrl?setTimeout(function(){ctrl.abort();},QCL_SERVER.timeoutMs):null;
+    var headers={"Content-Type":"application/json"};
+    if(qclAcct.token) headers["Authorization"]="Bearer "+qclAcct.token;
+    var init={method:opts.method||"GET",headers:headers};
+    if(opts.body) init.body=opts.body;
+    if(opts.keepalive) init.keepalive=true;
+    if(ctrl) init.signal=ctrl.signal;
+    return fetch(base+path,init).then(function(r){
+      if(timer) clearTimeout(timer);
+      return r.text().then(function(txt){
+        var body=null; try{ body=txt?JSON.parse(txt):null; }catch(e){}
+        return {status:r.status, ok:r.ok, body:body};
+      });
+    }).catch(function(e){ if(timer) clearTimeout(timer); throw e; });
+  }
+  function qclAcctErrText(res, fallback){
+    var b=res&&res.body;
+    if(b && (b.error||b.message||b.reason)) return String(b.error||b.message||b.reason).slice(0,200);
+    if(res && res.status===429) return "Too many tries — wait a minute, then try again.";
+    return fallback;
+  }
+  function qclAcctUserOf(body){
+    if(!body||typeof body!=="object") return {};
+    var u=body.user||body.account||body.me||body;
+    return (u&&typeof u==="object")?u:{};
+  }
+  function qclAcctApplyUser(body){
+    var u=qclAcctUserOf(body);
+    if(validEmail(u.email||"")) qclAcct.email=u.email;
+    if(typeof u.role==="string") qclAcct.role=u.role;
+    if(typeof u.name==="string"&&u.name) qclAcct.name=u.name.slice(0,80);
+    if(typeof u.hasPassword==="boolean") qclAcct.hasPassword=u.hasPassword;
+    if(typeof u.hasGoogle==="boolean") qclAcct.hasGoogle=u.hasGoogle;
+  }
+  function qclAcctApplyEntitlements(body){
+    if(!body||typeof body!=="object") return false;
+    // Worker summary may arrive nested (sign-in / /me: {entitlements:{...}})
+    if(body.entitlements && typeof body.entitlements==="object" && !Array.isArray(body.entitlements)
+       && (body.entitlements.full!==undefined || body.entitlements.labs || body.entitlements.admin!==undefined))
+      body=body.entitlements;
+    if(body.role) qclAcct.role=body.role;
+    var full=!!(body.fullAccess||body.full||body.admin||qclAcctIsAdmin());
+    var labs={};
+    var list=body.labs||body.unlockedLabs||body.labUnlocks||null;
+    if(Array.isArray(list)) list.forEach(function(n){ n=+n; if(n>=2&&n<=24) labs[n]=true; });
+    if(Array.isArray(body.entitlements)) body.entitlements.forEach(function(e){
+      if(!e) return;
+      if(e.kind==="full"||e.type==="full"||e.product==="full") full=true;
+      var n=+(e.lab!=null?e.lab:e.labNumber);
+      if(e.product && /^lab:/.test(e.product)) n=+e.product.slice(4);
+      if(n>=2&&n<=24) labs[n]=true;
+    });
+    if(Array.isArray(body.purchased)) body.purchased.forEach(function(prod){
+      if(prod==="full") full=true;
+      else if(/^lab:/.test(String(prod))){ var n=+String(prod).slice(4); if(n>=2&&n<=24) labs[n]=true; }
+    });
+    // Union with any grant verified this session: a just-paid unlock must
+    // not vanish because /entitlements lags the capture by a few seconds.
+    qclAcct.fullAccess=full; qclAcct.labs=labs;
+    qclAcctSaveSession();
+    return true;
+  }
+  function qclAcctRefreshLocks(){
+    if(window.__qclLockIcons) window.__qclLockIcons();
+    try{ renderHome(); }catch(e){}
+    try{ capSyncUI(); }catch(e){}
+    qclAcctRenderUI();
+  }
+
+
+  // ---------- progress sync ----------
+  // Worker progress contract: {labs:{"02":{status,step,...}}} is the
+  // canonical, server-merged furthest-per-lab record. We send that map
+  // (derived from the local save) PLUS the full snapshot under
+  // `snapshot` (preserved by the Worker as a top-level key) so drafts,
+  // notes, tiers etc. also follow the account. On pull, the labs map is
+  // overlaid on the snapshot, so a stale snapshot can never rewind a
+  // completed lab.
+  function qclAcctLabsMap(st){
+    var labs={}, now=new Date().toISOString();
+    for(var n=0;n<=23;n++){
+      var tiers=(st.tierBugDone&&st.tierBugDone[n])||{};
+      var tierCount=Object.keys(tiers).filter(function(k){return tiers[k];}).length;
+      var visited=Array.isArray(st.visited)&&st.visited.indexOf(n)>-1;
+      if(!st["lab"+n+"Paid"] && !tierCount && !visited && !(st.diff&&st.diff[n]) && !(st.skipped&&st.skipped[n])) continue;
+      labs[(n<10?"0":"")+n]={
+        status: st["lab"+n+"Paid"] ? "completed" : "in_progress",
+        step: tierCount, tiers:tiers,
+        diff:(st.diff&&st.diff[n])||null, skipped:!!(st.skipped&&st.skipped[n]),
+        updatedAt:now };
+    }
+    if(st.capBadge || st.capSteps>0)
+      labs["24"]={ status:st.capBadge?"completed":"in_progress", step:st.capSteps||0, updatedAt:now };
+    return labs;
+  }
+  function qclAcctSyncPayload(){
+    var snap=qclSnapshot();
+    // Never upload secrets or heavy/local-only bits.
+    if(snap.state){ snap.state.entitlementToken=null; }
+    if(snap.wallpaper && snap.wallpaper.type!=="builtin") snap.wallpaper={type:"builtin",key:"bloom"};
+    delete snap.history; // terminal/proxy/helper history stays on-device
+    var payload={ labs:qclAcctLabsMap(snap.state||{}), pts:(snap.state&&snap.state.pts)||0,
+                  snapshot:snap, updatedAt:new Date().toISOString() };
+    // Worker caps progress at 256KB — shed the bulkiest optional parts
+    // first rather than failing the sync.
+    if(JSON.stringify(payload).length>240000 && snap.drafts) delete snap.drafts.vscode;
+    if(JSON.stringify(payload).length>240000) delete snap.drafts;
+    if(JSON.stringify(payload).length>240000 && snap.state) snap.state.personalNotes=[];
+    return payload;
+  }
+  // Rebuild a snapshot-shaped object from a Worker progress payload:
+  // snapshot if present, with the furthest-per-lab map overlaid.
+  function qclAcctSnapshotFromProgress(progress){
+    if(!progress||typeof progress!=="object") return null;
+    var snap=(progress.snapshot&&progress.snapshot.state)
+      ? JSON.parse(JSON.stringify(progress.snapshot))
+      : (progress.state ? JSON.parse(JSON.stringify(progress)) : null);
+    var labs=progress.labs||{};
+    var hasLabs=Object.keys(labs).length>0;
+    if(!snap && !hasLabs) return null;
+    if(!snap) snap={app:"QCL Hacking",kind:"qcl-hacking-progress",version:3,state:{pts:0}};
+    var st=snap.state;
+    if(typeof progress.pts==="number") st.pts=Math.max(st.pts||0, progress.pts);
+    Object.keys(labs).forEach(function(k){
+      var n=+k, e=labs[k]||{};
+      if(!(n>=0&&n<=24)) return;
+      if(n<=23 && (e.status==="completed"||e.completed===true)) st["lab"+n+"Paid"]=true;
+      if(n===24){ if(e.status==="completed") st.capBadge=true;
+                  if(typeof e.step==="number") st.capSteps=Math.max(st.capSteps||0,e.step); }
+      if(e.tiers&&typeof e.tiers==="object"){
+        st.tierBugDone=st.tierBugDone||{}; st.tierBugDone[n]=st.tierBugDone[n]||{};
+        Object.keys(e.tiers).forEach(function(t){ if(e.tiers[t]) st.tierBugDone[n][t]=true; });
+      }
+      if(e.diff){ st.diff=st.diff||{}; if(!st.diff[n]) st.diff[n]=e.diff; }
+      if(e.skipped){ st.skipped=st.skipped||{}; st.skipped[n]=true; }
+    });
+    return snap;
+  }
+  function qclAcctPushProgress(keepalive){
+    if(!qclAcctSignedIn() || qclAcct.syncing) return Promise.resolve({ok:false,reason:"not signed in or already syncing"});
+    qclAcct.syncing=true; qclAcctRenderUI();
+    var snap;
+    try{ snap=qclAcctSyncPayload(); }catch(e){ qclAcct.syncing=false; return Promise.resolve({ok:false,reason:"snapshot failed"}); }
+    return qclAcctFetch("/progress",{method:"PUT",keepalive:!!keepalive,
+      body:JSON.stringify({progress:snap})})
+    .then(function(res){
+      qclAcct.syncing=false;
+      if(res.status===401){ qclAcctSessionExpired(); return {ok:false,reason:"session expired"}; }
+      if(!res.ok) throw new Error("http "+res.status);
+      qclAcct.dirty=false; qclAcct.lastSyncAt=new Date().toISOString(); qclAcct.status="synced";
+      qclAcctRenderUI();
+      return {ok:true};
+    }).catch(function(){
+      qclAcct.syncing=false; qclAcct.dirty=true; qclAcct.status="offline";
+      qclAcctRenderUI(); qclAcctScheduleRetry();
+      return {ok:false,reason:"server unreachable — saved on this device, will sync"};
+    });
+  }
+  function qclAcctScheduleRetry(){
+    if(qclAcctRetryTimer || !qclAcctSignedIn()) return;
+    qclAcctRetryTimer=setTimeout(function(){
+      qclAcctRetryTimer=null;
+      if(qclAcctSignedIn() && qclAcct.dirty) qclAcctPushProgress(false);
+    },20000);
+  }
+  // Merge = furthest progress per lab, from either side. Nothing earned
+  // on one device is ever lost to an older save from another.
+  function qclAcctMergeSnapshots(local, server){
+    if(!server || typeof server!=="object" || !server.state) return local;
+    var out=JSON.parse(JSON.stringify(local));
+    var a=out.state, b=server.state;
+    a.pts=Math.max(a.pts||0, b.pts||0);
+    for(var n=0;n<=23;n++) a["lab"+n+"Paid"]=!!(a["lab"+n+"Paid"]||b["lab"+n+"Paid"]);
+    ["reconRobots","reconJs","reconFuzz","agreed","scope","loggedIn","proof",
+     "adminForged","ssrfToken","xssStored","samlDomain","samlStrip","samlWrap","hotelRead","capBadge"]
+      .forEach(function(k){ a[k]=!!(a[k]||b[k]); });
+    ["toStage","hexStage","dtrStage","qckStage","nprStage","ffdStage","epxStage","flsStage",
+     "bskStage","mdlStage","nosqlStage","sqliStage","mcpStage","sstiStage","gqlStage","capSteps","step"]
+      .forEach(function(k){ a[k]=Math.max(a[k]||0, b[k]||0); });
+    function unionObj(x,y){ var o={}; [x,y].forEach(function(src){ if(src&&typeof src==="object") Object.keys(src).forEach(function(k){ if(src[k]) o[k]=src[k]; }); }); return o; }
+    a.skipped=unionObj(a.skipped,b.skipped);
+    a.capDone=unionObj(a.capDone,b.capDone);
+    a.diff=a.diff||{}; if(b.diff) Object.keys(b.diff).forEach(function(k){ if(!a.diff[k]) a.diff[k]=b.diff[k]; });
+    a.tierBugDone=a.tierBugDone||{};
+    if(b.tierBugDone) Object.keys(b.tierBugDone).forEach(function(k){
+      a.tierBugDone[k]=unionObj(a.tierBugDone[k], b.tierBugDone[k]);
+    });
+    a.tierBugProof=a.tierBugProof||{};
+    if(b.tierBugProof) Object.keys(b.tierBugProof).forEach(function(k){
+      if(typeof b.tierBugProof[k]==="string" && b.tierBugProof[k].length>String(a.tierBugProof[k]||"").length) a.tierBugProof[k]=b.tierBugProof[k];
+    });
+    a.capEntries=a.capEntries||{};
+    if(b.capEntries) Object.keys(b.capEntries).forEach(function(k){
+      if(typeof b.capEntries[k]==="string" && b.capEntries[k].length>String(a.capEntries[k]||"").length) a.capEntries[k]=b.capEntries[k];
+    });
+    a.helpHint=a.helpHint||{};
+    if(b.helpHint) Object.keys(b.helpHint).forEach(function(k){ a.helpHint[k]=Math.max(a.helpHint[k]||0, b.helpHint[k]||0); });
+    if(a.helpLab==null) a.helpLab=(typeof b.helpLab==="number"?b.helpLab:null);
+    function unionArr(x,y){ var seen={},o=[]; [].concat(x||[],y||[]).forEach(function(v){ var key=typeof v==="object"?JSON.stringify(v):String(v); if(!seen[key]){seen[key]=1;o.push(v);} }); return o; }
+    a.visited=unionArr(a.visited,b.visited);
+    a.visitDates=unionArr(a.visitDates,b.visitDates).sort();
+    a.personalNotes=unionArr(a.personalNotes,b.personalNotes);
+    if(!a.hunterName && b.hunterName) a.hunterName=b.hunterName;
+    if(!a.viewing && b.viewing) a.viewing=b.viewing;
+    // Identity: adopt the server copy only when this device has none and
+    // it belongs to the signed-in account. Device unlock fields
+    // (fullAccess/unlockedLabs/entitlement/entitlementToken) are NOT
+    // merged — account unlocks come from /entitlements only.
+    if(!a.account && b.account && b.account.email===qclAcct.email) a.account=b.account;
+    // Drafts: longer text wins, field by field.
+    var rd=(server.drafts&&server.drafts.report)||null;
+    if(rd){ out.drafts=out.drafts||{}; out.drafts.report=out.drafts.report||{};
+      Object.keys(rd).forEach(function(k){
+        if(typeof rd[k]==="string" && rd[k].length>String(out.drafts.report[k]||"").length) out.drafts.report[k]=rd[k];
+      });
+      if(!out.drafts.report.severity && rd.severity) out.drafts.report.severity=rd.severity;
+    }
+    if(server.drafts && server.drafts.vscode && !(out.drafts&&out.drafts.vscode)){
+      out.drafts=out.drafts||{}; out.drafts.vscode=server.drafts.vscode;
+    }
+    // Wallpaper + history: this device wins (local-only by design).
+    out.labsDone=undefined;
+    a.labsDone=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+      .filter(function(i){ return a["lab"+i+"Paid"]; }).length;
+    return out;
+  }
+  function qclAcctPullAndMerge(){
+    return qclAcctFetch("/progress").then(function(res){
+      if(res.status===401){ qclAcctSessionExpired(); return {ok:false,reason:"session expired"}; }
+      if(res.status===404) return {ok:true,found:false}; // first sign-in: local goes up
+      if(!res.ok) throw new Error("http "+res.status);
+      var body=res.body||{};
+      var serverSnap=qclAcctSnapshotFromProgress(body.progress||body.data||body);
+      if(!serverSnap) return {ok:true,found:false};
+      var local=qclSnapshot();
+      var merged=qclAcctMergeSnapshots(local, serverSnap);
+      // Apply through the existing restore path (sanitizes + re-renders +
+      // writes the local backup). It also schedules a sync, which pushes
+      // the merged result back up — both sides converge on "furthest".
+      qclApply(merged, "synced from your QCLabs account");
+      return {ok:true,found:true};
+    }).catch(function(){
+      qclAcct.status="offline"; qclAcct.dirty=true; qclAcctRenderUI(); qclAcctScheduleRetry();
+      return {ok:false,reason:"server unreachable"};
+    });
+  }
+  function qclAcctFetchEntitlements(){
+    return qclAcctFetch("/entitlements").then(function(res){
+      if(res.status===401){ qclAcctSessionExpired(); return {ok:false}; }
+      if(res.ok) qclAcctApplyEntitlements(res.body);
+      qclAcctRefreshLocks();
+      return {ok:res.ok};
+    }).catch(function(){ qclAcctRefreshLocks(); return {ok:false,reason:"offline — cached unlocks shown"}; });
+  }
+  // Full sign-in bootstrap: who am I, what do I own, merge progress, push.
+  function qclAcctBootstrap(){
+    if(!qclAcctSignedIn()) return Promise.resolve({ok:false});
+    qclAcct.status="syncing"; qclAcctRenderUI();
+    return qclAcctFetch("/me").then(function(res){
+      if(res.status===401){ qclAcctSessionExpired(); return {ok:false,reason:"session expired"}; }
+      if(res.ok){ qclAcctApplyUser(res.body); if(res.body&&res.body.entitlements) qclAcctApplyEntitlements(res.body); qclAcctSaveSession(); }
+      return qclAcctFetchEntitlements();
+    }).then(function(r){
+      if(!qclAcctSignedIn()) return {ok:false};
+      return qclAcctPullAndMerge();
+    }).then(function(r){
+      if(!qclAcctSignedIn()) return {ok:false};
+      return qclAcctPushProgress(false);
+    }).then(function(r){
+      if(qclAcctSignedIn() && qclAcct.status==="syncing") qclAcct.status="synced";
+      qclAcctRefreshLocks();
+      return {ok:qclAcctSignedIn()};
+    }).catch(function(){
+      // Offline / server down: stay signed in, keep local save, retry later.
+      qclAcct.status="offline"; qclAcct.dirty=true;
+      qclAcctRefreshLocks(); qclAcctScheduleRetry();
+      return {ok:false,reason:"offline"};
+    });
+  }
+  function qclAcctSessionExpired(){
+    qclAcct.token=null; qclAcct.role=null; qclAcct.fullAccess=false; qclAcct.labs={};
+    qclAcct.sessionGrantFull=false; qclAcct.sessionGrantLabs={};
+    qclAcct.status="signed-out"; qclAcctSaveSession(); qclAcctRefreshLocks();
+    toast("Your QCLabs session expired — sign in again to sync and restore account unlocks. Free labs and this device's save still work.",6200);
+  }
+  function qclAcctSignOut(){
+    var email=qclAcct.email;
+    // Best-effort final sync before dropping the token.
+    var done=function(){
+      qclAcct.token=null; qclAcct.email=null; qclAcct.role=null; qclAcct.name=null;
+      qclAcct.fullAccess=false; qclAcct.labs={};
+      qclAcct.sessionGrantFull=false; qclAcct.sessionGrantLabs={};
+      qclAcct.status="signed-out"; qclAcct.dirty=false; qclAcct.lastSyncAt=null;
+      qclAcctSaveSession();
+      // Clear the legacy on-device identity if it was this account, so the
+      // next person on a shared computer does not see it. Progress and any
+      // pre-existing device unlock stay exactly as they were.
+      if(S.account && S.account.email===email) S.account=null;
+      qclAcctRefreshLocks();
+      toast("Signed out — account unlocks are off. Free Labs 00–01 and anything already unlocked on this device still work; your progress is saved on this device and in your account.",7000);
+    };
+    var revoke=function(){
+      if(!qclAcctSignedIn()){ done(); return; }
+      qclAcctFetch("/auth/sign-out",{method:"POST",body:"{}"}).then(done,done);
+    };
+    if(qclAcctSignedIn() && qclAcct.dirty) qclAcctPushProgress(false).then(revoke,revoke);
+    else revoke();
+  }
+  window.__qclAcctSignOut=qclAcctSignOut;
+  // Called by the PayPal capture / verify paths after the SERVER verifies
+  // a payment while signed in: the grant belongs to the account, so it is
+  // held in the account layer (never persisted to the device save) and
+  // confirmed against /entitlements.
+  function qclAcctGrantVerified(kind, lab){
+    if(kind==="full") qclAcct.sessionGrantFull=true;
+    else if(kind==="lab" && lab>=2 && lab<=24) qclAcct.sessionGrantLabs[lab]=true;
+    qclAcctRefreshLocks();
+    qclAcctFetchEntitlements();
+  }
+  window.__qclAcctGrantVerified=qclAcctGrantVerified;
+
+
+  // ---------- account UI ----------
+  function qclAcctEsc(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function qclAcctStatusText(){
+    if(!qclAcctSignedIn()) return "Not signed in — progress saves on this device only.";
+    if(qclAcct.status==="offline") return "Signed in — server unreachable right now. Progress is saved on this device and will sync automatically.";
+    if(qclAcct.syncing||qclAcct.status==="syncing") return "Syncing your progress…";
+    if(qclAcct.lastSyncAt) return "Progress synced "+qclFmtTime(qclAcct.lastSyncAt)+".";
+    return "Signed in — progress syncs automatically as you work.";
+  }
+  function qclAcctAccessText(){
+    if(qclAcctIsAdmin()) return "Admin account — every lab is open, free.";
+    if(qclAcctFull()) return "Full Access is open on this account — every lab 02–24.";
+    var labs=Object.keys(qclAcct.labs).concat(Object.keys(qclAcct.sessionGrantLabs));
+    labs=labs.filter(function(v,i,a){ return a.indexOf(v)===i; }).map(Number).sort(function(x,y){return x-y;});
+    if(labs.length) return "Unlocked on this account: "+labs.map(function(n){ return "Lab "+(n<10?"0":"")+n; }).join(", ")+".";
+    if(qclAcctSignedIn()) return "Free account — Labs 00–01 open. Paid unlocks attach to this account.";
+    return "";
+  }
+  function qclAcctChipHtml(){
+    if(qclAcctSignedIn()){
+      return '<span class="grow"><b>Signed in as '+qclAcctEsc(qclAcct.email)+'</b>'
+        +(qclAcctIsAdmin()?'<span class="qcl-admin-badge">Admin</span>':"")
+        +'<span class="sub">'+qclAcctEsc(qclAcctAccessText())+" "+qclAcctEsc(qclAcctStatusText())+'</span></span>'
+        +'<button type="button" class="qcl-acct-btn ghost" data-acct-signout>Sign out</button>';
+    }
+    return '<span class="grow"><b>Take QCLabs with you</b>'
+      +'<span class="sub">Sign in (or create your free account) to sync progress and unlocks across devices. Buying a lab needs an account, so your purchase is never lost. Free Labs 00–01 need no account.</span></span>'
+      +'<button type="button" class="qcl-acct-btn" data-acct-open>Sign in / Create account</button>';
+  }
+  function qclAcctRenderUI(){
+    document.querySelectorAll("[data-acct-chip]").forEach(function(el){ el.innerHTML=qclAcctChipHtml(); });
+    var land=$("landAcct");
+    if(land){
+      land.innerHTML=qclAcctSignedIn()
+        ? '<span class="who">Signed in as '+qclAcctEsc(qclAcct.email)+'</span>'
+          +(qclAcctIsAdmin()?'<span class="qcl-admin-badge">Admin</span>':"")
+          +'<button type="button" data-acct-signout>Sign out</button>'
+        : '<span>Progress + unlocks on every device:</span><button type="button" data-acct-open>Sign in / Create account</button>';
+    }
+    // Checkout gate: buying requires an account; the purchase attaches to it.
+    var gate=$("pwAcctGate");
+    if(gate){
+      if(qclAcctIsAdmin()){
+        gate.className="signed";
+        gate.innerHTML="<b>Admin account</b> ("+qclAcctEsc(qclAcct.email)+") — every lab is already open free. No purchase needed."
+          +'<span class="qcl-admin-badge">Admin</span>';
+      } else if(qclAcctSignedIn()){
+        gate.className="signed";
+        gate.innerHTML="<b>Buying for your account:</b> "+qclAcctEsc(qclAcct.email)
+          +" — this unlock attaches to your account and follows you to any device you sign in on.";
+      } else {
+        gate.className="";
+        gate.innerHTML="<b>First, your free QCLabs account.</b> Everyone who pays gets an account, so your unlock is tied to you — not just this device. One tap with Google, or email + password. Free Labs 00–01 stay open either way."
+          +'<br><button type="button" class="qcl-acct-btn" data-acct-open-checkout>Create account / Sign in →</button>';
+      }
+    }
+    // While signed in, checkout email is the account email — locked, so a
+    // purchase can never attach to a typo'd address.
+    var pwEmail=$("pwEmail");
+    if(pwEmail){
+      if(qclAcctSignedIn()){ pwEmail.value=qclAcct.email; pwEmail.readOnly=true; pwEmail.title="Your signed-in account email"; }
+      else { pwEmail.readOnly=false; pwEmail.title=""; }
+    }
+    var pwVerifyEmail=$("pwVerifyEmail");
+    if(pwVerifyEmail && qclAcctSignedIn()) pwVerifyEmail.value=qclAcct.email;
+  }
+  function qclAcctShowStep(which){
+    ["Auth","Done"].forEach(function(s){
+      var el=$("qclAcctStep"+s); if(el) el.hidden=(s!==which);
+    });
+  }
+  function qclAcctOpenModal(reason){
+    var ov=$("qclAcctOverlay"); if(!ov) return;
+    var intro=$("qclAcctIntro");
+    if(intro && reason==="checkout") intro.textContent="Create your free account first — then your purchase attaches to it and your unlock follows you to any device. One tap with Google, or email + password. Already have an account? Sign in the same way.";
+    else if(intro) intro.textContent="One account for your progress and your unlocks, on every device. Sign in with Google in one tap, or use email + password. New here? Create your free account below. Free Labs 00–01 never need an account.";
+    if(qclAcctSignedIn()){
+      $("qclAcctDoneTitle").innerHTML="Signed in as "+qclAcctEsc(qclAcct.email)+(qclAcctIsAdmin()?'<span class="qcl-admin-badge">Admin</span>':"");
+      $("qclAcctDoneSub").textContent=qclAcctAccessText()+" "+qclAcctStatusText();
+      qclAcctSyncSetPwUI();
+      qclAcctShowStep("Done");
+    } else {
+      qclAcctShowStep("Auth");
+      qclAcctLoadGoogle();
+      var em=$("qclAcctEmail");
+      if(em && !em.value && S.account && S.account.email) em.value=S.account.email;
+      setTimeout(function(){ if(em) em.focus(); },60);
+    }
+    ov.classList.add("open");
+  }
+  function qclAcctCloseModal(){ var ov=$("qclAcctOverlay"); if(ov) ov.classList.remove("open"); }
+  window.__qclAcctOpen=qclAcctOpenModal;
+  // Gate for anything that takes money. Returns true when signed in;
+  // otherwise opens sign-in and runs cb after a successful sign-in.
+  function qclRequireAccount(cb){
+    if(qclAcctSignedIn()) return true;
+    qclAcctPending=(typeof cb==="function")?cb:null;
+    qclAcctOpenModal("checkout");
+    toast("Create your free account first — your purchase attaches to it, so your unlock is never lost.",5600);
+    return false;
+  }
+  window.__qclRequireAccount=qclRequireAccount;
+  function qclAcctAfterSignIn(){
+    qclAcctCloseModal();
+    qclAcctRefreshLocks();
+    var what=qclAcctIsAdmin() ? "Admin account — every lab is open free."
+      : qclAcctFull() ? "Full Access is open on your account."
+      : "Your progress and unlocks now follow this account.";
+    toast("✓ Signed in as "+qclAcct.email+". "+what,6200);
+    var cb=qclAcctPending; qclAcctPending=null;
+    if(cb) setTimeout(cb,80);
+  }
+  // ---------- Google one-tap (GIS) ----------
+  // Client id comes from GET /auth/config, so no frontend edit is needed
+  // when Micheal creates the OAuth client. Until then the Google button
+  // and divider stay hidden and email+password works alone.
+  function qclAcctLoadGoogle(){
+    if(qclAcctGoogleClientId!==undefined){ qclAcctRenderGoogle(); return; }
+    qclAcctFetch("/auth/config").then(function(res){
+      qclAcctGoogleClientId=(res.ok&&res.body&&res.body.googleClientId)||null;
+      qclAcctRenderGoogle();
+    }).catch(function(){ qclAcctGoogleClientId=null; qclAcctRenderGoogle(); });
+  }
+  function qclAcctRenderGoogle(){
+    var box=$("qclAcctGoogle"), divider=$("qclAcctDivider");
+    if(!box) return;
+    if(!qclAcctGoogleClientId){ box.innerHTML=""; if(divider) divider.style.display="none"; return; }
+    if(divider) divider.style.display="";
+    if(box.dataset.rendered) return;
+    var render=function(){
+      if(!window.google||!google.accounts||!google.accounts.id) return;
+      google.accounts.id.initialize({ client_id:qclAcctGoogleClientId,
+        callback:function(resp){ qclAcctGoogleCredential(resp&&resp.credential); } });
+      google.accounts.id.renderButton(box,{ theme:"filled_black", size:"large",
+        text:"continue_with", shape:"pill", width:320 });
+      box.dataset.rendered="1";
+    };
+    if(window.google&&google.accounts&&google.accounts.id){ render(); return; }
+    var s=document.createElement("script");
+    s.src="https://accounts.google.com/gsi/client"; s.async=true; s.defer=true;
+    s.onload=render;
+    s.onerror=function(){ box.innerHTML=""; if(divider) divider.style.display="none"; };
+    document.head.appendChild(s);
+  }
+  function qclAcctGoogleCredential(credential){
+    var err=$("qclAcctErr1");
+    if(!credential){ if(err) err.textContent="Google sign-in did not finish — try again, or use email + password."; return; }
+    if(err) err.textContent="";
+    qclAcctFetch("/auth/google",{method:"POST",body:JSON.stringify({credential:credential})})
+    .then(function(res){
+      var body=res.body||{};
+      if(!res.ok || !body.token){
+        if(err) err.textContent=qclAcctErrText(res,"Google sign-in did not work — try again, or use email + password.");
+        return;
+      }
+      qclAcctAdoptSession(body);
+      if(body.passwordCleared) setTimeout(function(){
+        toast("For your security we cleared the old password on this account (it was set before this email was verified). Add a new one anytime in the account box.",8000);
+      },900);
+    }).catch(function(){
+      if(err) err.textContent="Could not reach the QCLabs server — check your connection and try again. Free labs still work, and progress keeps saving on this device.";
+    });
+  }
+  // Shared success path for register / login / Google.
+  function qclAcctAdoptSession(body){
+    var token=body.token||body.sessionToken||body.accessToken||(body.session&&body.session.token);
+    if(!token) return false;
+    qclAcct.token=String(token); qclAcct.role=null;
+    qclAcct.fullAccess=false; qclAcct.labs={};
+    qclAcct.sessionGrantFull=false; qclAcct.sessionGrantLabs={};
+    qclAcctApplyUser(body);
+    if(body.entitlements||body.fullAccess||body.labs) qclAcctApplyEntitlements(body);
+    qclAcctSaveSession();
+    // Keep the legacy on-device identity in step (name for certificate).
+    if(!S.account || S.account.email!==qclAcct.email){
+      S.account={name:(S.account&&S.account.name)||qclAcct.name||"",email:qclAcct.email,
+                 plan:qclAcctFull()?"full":"trial",joinedAt:new Date().toISOString()};
+    }
+    qclAcctBootstrap().then(qclAcctAfterSignIn);
+    return true;
+  }
+  function qclAcctWireUI(){
+    document.addEventListener("click",function(e){
+      var t=e.target;
+      if(!t || !t.closest) return;
+      if(t.closest("[data-acct-open]")){ qclAcctPending=null; qclAcctOpenModal(); }
+      else if(t.closest("[data-acct-open-checkout]")){ qclRequireAccount(function(){ if(window.__qclShowPaywall) window.__qclShowPaywall(null); }); }
+      else if(t.closest("[data-acct-signout]")){ qclAcctSignOut(); }
+      else if(t.closest("[data-acct-close]")){ qclAcctPending=null; qclAcctCloseModal(); }
+      else if(t=== $("qclAcctOverlay")){ qclAcctPending=null; qclAcctCloseModal(); }
+    });
+    document.addEventListener("keydown",function(e){
+      if(e.key==="Escape") qclAcctCloseModal();
+    });
+    function wireShow(btnId,inputId){
+      var btn=$(btnId), input=$(inputId);
+      if(btn&&input) btn.addEventListener("click",function(){
+        var show=input.type==="password";
+        input.type=show?"text":"password";
+        btn.textContent=show?"Hide":"Show";
+        input.focus();
+      });
+    }
+    wireShow("qclAcctShowPw","qclAcctPassword");
+    wireShow("qclAcctShowNewPw","qclAcctNewPassword");
+    var form=$("qclAcctForm"), signInBtn=$("qclAcctSignIn"), createBtn=$("qclAcctCreate");
+    function passwordAuth(path,btn,busyText,doneText){
+      var email=($("qclAcctEmail").value||"").trim().toLowerCase();
+      var password=$("qclAcctPassword").value||"";
+      var err=$("qclAcctErr1");
+      if(!validEmail(email)){ err.textContent="That email does not look right — check it and try again."; $("qclAcctEmail").focus(); return; }
+      if(password.length<8){ err.textContent="Use a password of at least 8 characters."; $("qclAcctPassword").focus(); return; }
+      err.textContent=""; btn.disabled=true; btn.textContent=busyText;
+      // Let the browser offer to save the login for next device/visit.
+      $("qclAcctPassword").autocomplete=(path==="/auth/register")?"new-password":"current-password";
+      qclAcctFetch(path,{method:"POST",body:JSON.stringify({email:email,password:password})})
+      .then(function(res){
+        btn.disabled=false; btn.textContent=doneText;
+        var body=res.body||{};
+        if(!res.ok || !body.token){
+          err.textContent=qclAcctErrText(res,path==="/auth/register"
+            ? "Could not create the account right now — try again in a minute."
+            : "Email or password is not right. Check them and try again.");
+          return;
+        }
+        $("qclAcctPassword").value="";
+        qclAcctAdoptSession(body);
+      }).catch(function(){
+        btn.disabled=false; btn.textContent=doneText;
+        err.textContent="Could not reach the QCLabs server — check your connection and try again. Free labs still work, and progress keeps saving on this device.";
+      });
+    }
+    if(form) form.addEventListener("submit",function(e){
+      e.preventDefault();
+      passwordAuth("/auth/login",signInBtn,"Signing in…","Sign in →");
+    });
+    if(createBtn) createBtn.addEventListener("click",function(){
+      passwordAuth("/auth/register",createBtn,"Creating…","Create account");
+    });
+    var setPwBtn=$("qclAcctSetPwBtn");
+    if(setPwBtn) setPwBtn.addEventListener("click",function(){
+      var password=$("qclAcctNewPassword").value||"";
+      var err=$("qclAcctErr2"), ok=$("qclAcctOk2");
+      ok.textContent="";
+      if(password.length<8){ err.textContent="Use a password of at least 8 characters."; return; }
+      var payload={password:password};
+      if(qclAcct.hasPassword) payload.currentPassword=$("qclAcctCurrentPassword").value||"";
+      err.textContent=""; setPwBtn.disabled=true; setPwBtn.textContent="Saving…";
+      qclAcctFetch("/auth/set-password",{method:"POST",body:JSON.stringify(payload)})
+      .then(function(res){
+        setPwBtn.disabled=false; setPwBtn.textContent="Save password";
+        if(!res.ok){ err.textContent=qclAcctErrText(res,"Could not save the password — try again."); return; }
+        qclAcct.hasPassword=true;
+        $("qclAcctNewPassword").value=""; $("qclAcctCurrentPassword").value="";
+        qclAcctSyncSetPwUI();
+        ok.textContent="Password saved — you can now sign in with email + password on any device.";
+      }).catch(function(){
+        setPwBtn.disabled=false; setPwBtn.textContent="Save password";
+        err.textContent="Could not reach the QCLabs server — try again in a minute.";
+      });
+    });
+    var doneBtn=$("qclAcctDoneBtn"); if(doneBtn) doneBtn.addEventListener("click",qclAcctCloseModal);
+    var outBtn=$("qclAcctSignOut"); if(outBtn) outBtn.addEventListener("click",function(){ qclAcctCloseModal(); qclAcctSignOut(); });
+    window.addEventListener("online",function(){ if(qclAcctSignedIn()&&qclAcct.dirty) qclAcctPushProgress(false); });
+    document.addEventListener("visibilitychange",function(){
+      if(document.visibilityState==="hidden" && qclAcctSignedIn() && qclAcct.dirty) qclAcctPushProgress(true);
+      else if(document.visibilityState==="visible" && qclAcctSignedIn() && qclAcct.dirty) qclAcctPushProgress(false);
+    });
+    window.addEventListener("beforeunload",function(){
+      if(qclAcctSignedIn() && qclAcct.dirty){
+        // keepalive fetch survives unload in modern browsers; localStorage
+        // backup already holds everything either way.
+        try{ qclAcctPushProgress(true); }catch(e){}
+      }
+    });
+  }
+  function qclAcctSyncSetPwUI(){
+    var label=$("qclAcctSetPwLabel"), wrap=$("qclAcctCurrentPwWrap");
+    if(label) label.textContent=qclAcct.hasPassword
+      ? "Change your password"
+      : "Add a password (optional — sign in without Google next time)";
+    if(wrap) wrap.hidden=!qclAcct.hasPassword;
+  }
+  // Init after the whole page script has run (local save already loaded),
+  // so a server merge can never be overwritten by the on-device restore.
+  qclAcctLoadSession();
+  setTimeout(function(){
+    qclAcctWireUI();
+    qclAcctRenderUI();
+    if(qclAcctSignedIn()) qclAcctBootstrap();
+  },0);
+
   // Owner-setup status line: reflects the real config, checked live.
   function qclRenderServerStatus(){
     var el=document.getElementById("pwServerStatus"); if(!el) return;
@@ -5475,7 +6273,7 @@ Accept: application/json</textarea></div>
   // ---------- welcome window, account, trial gate ----------
   var QCL_TRIAL_SITES={home:1,instructions:1,vault:1,api:1,mail:1,h1:1,"404":1};
   var QCL_SITE_LAB={bank:6,health:2,cloud:3,shop:4,ride:5,hotel:7,nexus:9,mailforge:10,pulse:11,signet:12,passnest:13,summit:14,hexvault:15,docutrail:16,quickcart:17,netprobe:18,feedforge:19,edgeproxy:20,flashseat:21,basketly:22,loopmail:23,admin:2};
-  function qclLabUnlocked(n){ return QCL_PAYMENTS.trialLabs.indexOf(n)>-1 || qclFullAccess() || !!(S.unlockedLabs&&S.unlockedLabs[n]); }
+  function qclLabUnlocked(n){ return QCL_PAYMENTS.trialLabs.indexOf(n)>-1 || qclFullAccess() || !!(S.unlockedLabs&&S.unlockedLabs[n]) || (typeof qclAcctLab==="function"&&qclAcctLab(n)); }
   window.__qclLabUnlocked=qclLabUnlocked;
   var pwChoice={kind:"full",lab:null};
   // PayPal in-academy checkout state. ppConfig: null = not checked yet,
@@ -5539,6 +6337,7 @@ Accept: application/json</textarea></div>
     var lt=$("pwLabTitle"); if(lt) lt.textContent="Just one lab";
     var lo=$("pwOptLab"); if(lo) lo.style.display=lab===24?"none":"";
     if(S.account){ if($("pwName")) $("pwName").value=S.account.name||""; if($("pwEmail")) $("pwEmail").value=S.account.email||""; if($("pwVerifyEmail")) $("pwVerifyEmail").value=S.account.email||""; }
+    if(typeof qclAcctRenderUI==="function") qclAcctRenderUI();
     pwRender();
     if(desktopOpen) desktopOpen("checkout");
   }
@@ -5562,6 +6361,11 @@ Accept: application/json</textarea></div>
     ppMsg("Payment not verified yet — nothing was unlocked"+(reason?" ("+reason+")":"")+". Unlock may not be instant until tested. Do not pay again — email antmik239@gmail.com with the email you paid with + your PayPal order ID.","#ffb000");
   }
   function ppValidate(){
+    if(!window.__qclRequireAccount || !window.__qclRequireAccount(function(){ showPaywall(pwChoice.lab,pwChoice.kind); })){
+      $("pwErr").textContent="Create your free account / sign in first — your purchase attaches to your account, so your unlock follows you to any device.";
+      return null;
+    }
+    if($("pwEmail")) $("pwEmail").value=window.__qclAcctState().email;
     var email=($("pwEmail")?$("pwEmail").value:"").trim();
     if(!validEmail(email)){ $("pwErr").textContent="Add a valid email first — your unlock is tied to it."; if($("pwEmail")) $("pwEmail").focus(); return null; }
     var terms=$("pwTerms");
@@ -5608,7 +6412,7 @@ Accept: application/json</textarea></div>
           ppPendingEmail=email;
           ppMsg("Starting PayPal checkout…");
           return qclServerFetch(qclServerBase()+"/paypal/create-order",{method:"POST",
-            body:JSON.stringify({kind:pwChoice.kind,lab:pwChoice.kind==="lab"?pwChoice.lab:null,email:email})})
+            body:JSON.stringify({kind:pwChoice.kind,lab:pwChoice.kind==="lab"?pwChoice.lab:null,email:email,accountEmail:window.__qclAcctState().email})})
             .then(function(r){
               if(r&&r.orderID){ ppMsg(""); return r.orderID; }
               throw new Error("no order id");
@@ -5622,12 +6426,18 @@ Accept: application/json</textarea></div>
           var email=ppPendingEmail||($("pwEmail")?$("pwEmail").value:"").trim();
           ppMsg("Payment sent — verifying with the server…");
           return qclServerFetch(qclServerBase()+"/paypal/capture-order",{method:"POST",
-            body:JSON.stringify({orderID:data.orderID,email:email})})
+            body:JSON.stringify({orderID:data.orderID,email:email,accountEmail:window.__qclAcctState().email})})
             .then(function(v){
               if(v&&v.verified===true&&(v.kind==="full"||v.kind==="lab")){
                 if(v.token) S.entitlementToken=String(v.token).slice(0,500);
-                var granted=qclGrantEntitlement({kind:v.kind,lab:(typeof v.lab==="number"?v.lab:null),
-                  provider:"paypal",productId:v.productId||"",orderId:v.orderId||data.orderID});
+                var granted;
+                if(window.__qclAcctState && window.__qclAcctState().signedIn){
+                  window.__qclAcctGrantVerified(v.kind,(typeof v.lab==="number"?v.lab:null));
+                  granted=true;
+                } else {
+                  granted=qclGrantEntitlement({kind:v.kind,lab:(typeof v.lab==="number"?v.lab:null),
+                    provider:"paypal",productId:v.productId||"",orderId:v.orderId||data.orderID});
+                }
                 if(granted){
                   var nm=($("pwName")?$("pwName").value:"").trim();
                   S.account={name:nm||(S.account&&S.account.name)||"",email:email,
@@ -5768,6 +6578,8 @@ Accept: application/json</textarea></div>
     var plan="trial";
     var tb=$("trialBtn"); if(tb) tb.addEventListener("click",function(){ plan="trial"; enterDesktop("Free trial open — instructions first, then Lab 00 Recon and Lab 01 on VaultChain.",true); });
     var fb=$("fullBtn"); if(fb) fb.addEventListener("click",function(){
+      if(window.__qclAcctState && window.__qclAcctState().signedIn){ showPaywall(null,"full"); return; }
+      if(window.__qclRequireAccount && !window.__qclRequireAccount(function(){ showPaywall(null,"full"); })) return;
       plan="full";
       $("signupTitle").textContent="Full Access — $6 one-time";
       $("signupSub").textContent="Every lab 02–24 for "+qclPrice(QCL_PAYMENTS.fullAccess.priceCents)+" one-time, or unlock a single lab (02–23) for "+qclPrice(QCL_PAYMENTS.singleLab.priceCents)+" inside. Pay with PayPal right here in QCLabs; access unlocks after the server verifies your payment. Free trial opens either way.";
@@ -5801,6 +6613,11 @@ Accept: application/json</textarea></div>
     var pwf=$("paywallForm");
     if(pwf) pwf.addEventListener("submit",function(e){
       e.preventDefault();
+      if(!window.__qclRequireAccount(function(){ showPaywall(pwChoice.lab,pwChoice.kind); })){
+        $("pwErr").textContent="Create your free account / sign in first — your purchase attaches to your account.";
+        return;
+      }
+      if($("pwEmail")) $("pwEmail").value=window.__qclAcctState().email;
       var name=$("pwName").value.trim(), email=$("pwEmail").value.trim();
       if(name.length<2){ $("pwErr").textContent="Add your name first."; $("pwName").focus(); return; }
       if(!validEmail(email)){ $("pwErr").textContent="That email does not look right — check it and try again."; $("pwEmail").focus(); return; }
@@ -5829,6 +6646,10 @@ Accept: application/json</textarea></div>
     var pwc=$("paywallClose"); if(pwc) pwc.addEventListener("click",function(){ if(window.__qclCloseApp) window.__qclCloseApp("checkout"); });
     var pwv=$("pwVerifyBtn");
     if(pwv) pwv.addEventListener("click",function(){
+      if(!window.__qclRequireAccount(function(){ showPaywall(pwChoice.lab,pwChoice.kind); })){
+        var _m=$("pwVerifyMsg"); if(_m) _m.textContent="Sign in first (same email you paid with) — the verified unlock attaches to your account.";
+        return;
+      }
       var email=($("pwVerifyEmail")?$("pwVerifyEmail").value:"").trim()||($("pwEmail")?$("pwEmail").value:"").trim();
       var orderId=($("pwOrderId")?$("pwOrderId").value:"").trim();
       var msg=$("pwVerifyMsg"), err=$("pwVerifyErr");
@@ -7585,7 +8406,7 @@ Accept: application/json</textarea></div>
   // ---------- Capstone gate + written entries + Bounty Ready badge ----------
   var CAP_ENTRY_SPEC={1:{label:"the program name",min:3},2:{label:"the in-scope target",min:4},3:{label:"a summary of the finding",min:20},4:{label:"the report draft or link",min:12},5:{label:"the submission / Triaged status entry",min:8}};
   function capLabsPaidCount(){ var c=0; for(var n=0;n<=23;n++){ if(LAB_PAID(n)) c++; } return c; }
-  function capUnlocked(){ return capLabsPaidCount()>=24; }
+  function capUnlocked(){ return capLabsPaidCount()>=24 || (typeof qclAcctIsAdmin==="function"&&qclAcctIsAdmin()); }
   function capEntryValue(step){ var el=document.querySelector('[data-capentry="'+step+'"]'); var saved=(S.capEntries&&S.capEntries[step])||""; if(el && el.value) return el.value; return saved; }
   function capCollectEntries(){ if(!S.capEntries) S.capEntries={}; [1,2,3,4,5].forEach(function(step){ var el=document.querySelector('[data-capentry="'+step+'"]'); if(el && (el.value!=="" || !S.capEntries[step])) S.capEntries[step]=el.value; }); }
   function capEntryValid(step){ var v=String(capEntryValue(step)||"").trim(); return v.length>=CAP_ENTRY_SPEC[step].min && /[A-Za-z0-9]/.test(v); }
@@ -8441,7 +9262,7 @@ Accept: application/json</textarea></div>
       {keys:["easy","medium","hard","professional","difficulty","tier","markers","protocol guide"],title:"Easy · Medium · Hard · Professional — what changes",body:"<p>You set the tier in each company's own mock window inside QCL (the ⚙️ difficulty box) — these are in-page mock sites, not real company sites in a real browser — per lab:</p><ul><li><b>Labs 01–23 — each difficulty is a different bug.</b> Easy, Medium and Hard are three distinct vulnerabilities in the same company. The banner at the top of the lab names all three and marks the one you selected.</li><li><b>Easy — first bug + tutorial.</b> Numbered yellow markers, Lab Guide and blue protocol guide.</li><li><b>Medium / Hard — second / third bug, guided.</b> Markers vanish; the blue protocol guide switches to that tier's bug.</li><li><b>Professional — fourth bug, bare page.</b> No markers, no guide, no walkthrough. Just the company's site, like a real program.</li></ul><p>Skipping a tier never blocks you — skipped tiers wait in Progress &amp; Review, and revisiting never costs points. And you can always ask me: pick the lab in the box at the top of this window and I'll walk you through it on any tier.</p>"},
       {keys:["price","cost","refund","pay","buy","unlock","full access","single lab","terms","privacy","share my account","support","contact","paid but locked","locked after paying","certificate","who made"],title:"Price, refunds, support & terms — plainly",body:"<p><b>Labs 00–01 are free</b>, no card, no time limit. <b>Full Access is $6 one-time</b> (Labs 02–24, no subscription). <b>One single lab (Labs 02–23) is $2 one-time and you keep it</b> — Lab 24 Capstone isn't sold singly, one lab alone doesn't earn the certificate, and there's no upgrade credit toward Full Access. Completing Labs 00–23 earns the certificate; Lab 24, the Capstone, is separate graduation and is not required for it.</p><p><b>All sales are final — no refunds.</b> That is why the free labs exist: try Labs 00–01 first and only pay if QCL is for you. Checkout starts inside QCLabs Access and runs on PayPal; unlock may not be instant — verify with your email + order ID after paying.</p><p><b>Support:</b> Anthony Quinones — <a href=\"mailto:antmik239@gmail.com\">antmik239@gmail.com</a>. Access is granted after the server verifies PayPal's payment confirmation, so an unlock may not be instant after paying. If you have paid and a lab is still locked, email support with the email you paid with — do not pay again.</p><p><b>About the labs:</b> Anthony Quinones designed the curriculum and reviewed the labs. Targets are simulated; bug classes, CWEs, and fixes are real.</p><p>Access is <b>personal use only</b> — no sharing, reselling or copying the course. Progress saves on this device; export a code to move phones (Save &amp; Library). Payment runs on PayPal's hosted page and QCL never sees your card.</p>"},
       {keys:["points","money","cash","dollars","payout","get paid","simulated"],title:"Points & money — the honest version",body:"<p><b>Points</b> are QCL's score: each lab pays a fixed amount when its report passes (500 for Lab 01 up to 1,000 for Lab 03), and points drive your level — Lv 1 Newcomer at 0, up to Lv 7 Bounty Ready at 10,300.</p><p><b>The dollar figure is a Simulated Bounty Value</b> — roughly 100 pts ≈ $1 — showing what a bug like yours typically pays on a REAL program, so you learn how severity is priced. QCL itself pays no cash and there is no cash-out; anyone who tells you a training site pays out for points is scamming you.</p><p><b>Real money exists in exactly one place:</b> the Lab 24 Capstone — a real program paying you directly for a real, triaged report, if it pays at all. Many first reports pay $0 or close as duplicates; that is normal. Everything before it is training for that, and your certificate comes from Labs 00–23 — the Capstone is separate graduation.</p>"},
-      {keys:["save","export","import","library computer","progress code","backup","restore"],title:"Saving your progress — especially at the library",body:"<p>Your progress <b>auto-saves on this device</b> every few seconds — points, labs, tiers, drafts, wallpaper, your notes, streak, and terminal / proxy / Ask QCLabs history. But a library computer isn't yours, so before you leave it:</p><ol><li>Open <b>💾 Save &amp; Library</b> (desktop icon or QCL menu).</li><li><b>Export the file</b> (<code>qcl-progress.json</code>) and email it to yourself or put it in Drive / on a USB — or <b>Copy the progress code</b> into your notes.</li><li>On the next computer or your phone: open QCL → Save &amp; Library → <b>Import</b> the file or <b>Restore from code</b>. Everything comes back.</li><li>Back on the library machine, hit <b>Clear save on this device</b> so the next person starts clean.</li></ol><p>There's no account and no cloud sync — the file or code YOU carry is the backup. That's deliberate: nothing about your practice sits on a server.</p>",act:"save"},
+      {keys:["save","export","import","library computer","progress code","backup","restore"],title:"Saving your progress — especially at the library",body:"<p>Your progress <b>auto-saves on this device</b> every few seconds — points, labs, tiers, drafts, wallpaper, your notes, streak, and terminal / proxy / Ask QCLabs history. But a library computer isn't yours, so before you leave it:</p><ol><li>Open <b>💾 Save &amp; Library</b> (desktop icon or QCL menu).</li><li><b>Export the file</b> (<code>qcl-progress.json</code>) and email it to yourself or put it in Drive / on a USB — or <b>Copy the progress code</b> into your notes.</li><li>On the next computer or your phone: open QCL → Save &amp; Library → <b>Import</b> the file or <b>Restore from code</b>. Everything comes back.</li><li>Back on the library machine, hit <b>Clear save on this device</b> so the next person starts clean.</li></ol><p>Sign in and your progress syncs to your QCLabs account automatically; the file or code YOU carry is your own extra backup. Signed out, everything stays on this device.</p>",act:"save"},
       {keys:["rules","sign the","legal","safe harbor","scope","allowed","permission","roe","engagement"],title:"Rules of Engagement — why the signing gate exists",body:"<p>The Rules window is the one mandatory step: tick the three boxes, type your name, agree. It mirrors real programs exactly — written permission (the program's scope) plus safe harbor (they won't pursue you for good-faith, in-scope testing) is what separates a bounty hunter from a criminal.</p><p><b>The rules that matter everywhere:</b> only test what's in scope · test accounts only, never real people's data · minimum proof, then stop · report it, don't sit on it. Inside QCL everything is a mock and in scope by design — the gate exists so the habit is burned in before the Capstone sends you to a real program.</p>",act:"rules"},
       {keys:["level","xp","experience points"],title:"Levels — what they mean",body:"<p>Levels are just your points made visible: <b>Lv 1 Newcomer</b> (0) · Lv 2 Explorer (1,100) · Lv 3 Operator (3,000) · Lv 4 Hunter (4,900) · Lv 5 Breaker (6,800) · Lv 6 Specialist (8,900) · <b>Lv 7 Bounty Ready</b> (10,300 + the Capstone plan).</p><p>They don't lock anything — access is the trial / Full Access / per-lab gate (Labs 00–01 free), never your level, and skipping a tier is allowed. The level's job is honesty: it tells you when you've banked enough reps for the next depth. Your current level and what's next are always in Progress &amp; Review and the desktop widget.</p>",act:"progress"},
       {keys:["path traversal", "traversal", "lfi", "../", "etc/passwd", "docutrail", "local file"],lab:16,title:"Path traversal / LFI — the filename that climbs",body:"<p><b>Plain English:</b> a site stores files in one folder and downloads them by name — <code>/download?file=invoice.pdf</code>. The server glues your input onto its folder path and opens the result. But <code>../</code> means “the folder above”, so <code>../../../../etc/passwd</code> climbs out of the store entirely and the server hands you a system file. Same climb, different aim: private config, keys, source code.</p><p><b>The check that matters</b> is never “does the name look clean” — it is “does the resolved path still live inside the allowed folder”. Lab 16 on DocuTrail runs the whole chain.</p>"},
